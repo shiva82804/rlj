@@ -323,10 +323,3 @@ function AddStudent() {
 After updating server data, the cached data might become outdated.
 
 `invalidateQueries()` marks matching cached queries as stale and normally triggers a refetch for active matching queries.
-
-Example:
-
-```jsx
-const queryClient = useQueryClient();
-
-const mutation = useMutation({
